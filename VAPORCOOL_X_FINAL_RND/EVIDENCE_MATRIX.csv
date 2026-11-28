@@ -1,0 +1,7 @@
+Source,Claim,Equations_or_Method,Data_Type,Red_Team_Audit_Verdict
+"Techfest 2026-27 PDF","Regeneration must be demonstrated at or below 40 C; max 10-page Round-1 PDF","Official competition brief","[L] Specification","Verified; invalidates any 42-45 C fallback mode."
+"future_cool v1 (absorber_model.py)","24-26% LiCl at 24.5 C removes 1.58 kg/h with 1.1 m2 membrane","Lumped K_m=1.6e-6, isothermal T_sol=24.5 C","[A]/[C] Unvalidated","REJECTED: Ignores Q_abs (~1100 W) heating solution and gas-side resistance (K_ov=1.3e-7)."
+"future_cool v1 (system_energy.py)","VAPORCOOL-X saves 7.9-8.5% using +4K Tevap lift + full condensate C2","Assumed +4K lift and full 1.58 kg/h condensate","[A]/[C] Flawed","REJECTED: Double-counts condensate (dry evaporator produces 0 condensate) & ignores Q_abs cooling load."
+"Conde (2004), DOI:10.1016/j.ijthermalsci.2003.09.003","LiCl water activity a_w(xi, T) up to crystallization","10-parameter correlation with theta=T/647.096","[L] Experimental fit","VERIFIED: Matches Greenspan (1977) 45 wt% ERH (11.5%) to <0.002."
+"PTFE Membrane LEP (DOI:10.1016/j.memsci.2024.123449)","Hydrophobic PTFE prevents droplet carryover","Young-Laplace LEP = -B*gamma*cos(theta)/r_max","[L] Experimental","VERIFIED: LEP ~198 kPa at 0.22 um, 16.5x safety factor at 12 kPa pump head."
+"Condensate Pre-Cooler (DOI:10.1038/s41598-024-82863-0)","Evaporator condensate pre-cools condenser air","Adiabatic pad effectiveness ~0.65","[L] Experimental","VERIFIED: Saves ~2.8-2.9% net power in Indian humid/coastal climates at low BOM."

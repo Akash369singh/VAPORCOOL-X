@@ -1,0 +1,53 @@
+# VAPORCOOL-X Configuration & Provenance Registry
+# Tags: [A] Engineering assumption, [L] Literature-derived, [C] Calculated, [M] Measured
+
+baseline_ac:
+  model_reference: "Voltas 1.5 TR 5-Star Inverter Split AC (e.g., 185V series)" # [L]
+  cooling_capacity_W: 5200.0        # [L] Rated full-load cooling capacity (W)
+  rated_power_W: 1400.0             # [L] Rated full-load electrical input (W), range 1355-1430 W
+  rated_cop: 3.714                  # [C] 5200 / 1400
+  iseer: 4.51                       # [L] Rated ISEER
+  indoor_airflow_cmh: 920.0         # [L] ~541 CFM = 920 m3/h
+  indoor_airflow_m3_s: 0.2556       # [C] 920 / 3600
+  outdoor_airflow_m3_s: 0.65        # [A] Typical 1.5 TR outdoor condenser fan airflow
+  fan_efficiency: 0.55              # [A] Combined motor + impeller efficiency
+  compressor_lift_saving_pct_per_K: 2.6  # [L] ~2.5-3.0% compressor power reduction per 1 K Tevap lift
+  condenser_drop_saving_pct_per_K: 2.2   # [L] ~2.0-2.5% compressor power reduction per 1 K Tcond drop
+  ambient_pressure_Pa: 101325.0     # [L] Standard sea-level atmospheric pressure
+
+indoor_target:
+  dry_bulb_C: 25.0                  # [A] Standard indoor comfort setpoint
+  target_rh: 0.55                   # [A] Target indoor RH (55%)
+  room_latent_load_W: 1100.0        # [A] Typical residential room latent load (occupants + infiltration)
+  room_sensible_load_W: 3600.0      # [A] Typical residential room sensible load
+
+climates_india:
+  hot_humid_coastal:
+    name: "Hot-Humid Coastal (Mumbai/Chennai Summer)"
+    T_db_C: 35.5                    # [L] ISHRAE/ASHRAE 1% design
+    T_wb_C: 27.2                    # [L]
+    rh: 0.53                        # [C] Consistent with 35.5C DB / 27.2C WB
+  typical_humid_summer:
+    name: "Typical Humid Summer (Kolkata/Coastal)"
+    T_db_C: 34.0                    # [L]
+    rh: 0.60                        # [A]
+  monsoon_peak:
+    name: "Monsoon Peak (Mumbai/Delhi Monsoon)"
+    T_db_C: 30.0                    # [L] ISHRAE monsoon
+    rh: 0.80                        # [L] High-RH monsoon
+  hot_dry:
+    name: "Hot-Dry Summer (Delhi/Jaipur May)"
+    T_db_C: 42.0                    # [L] ISHRAE peak summer
+    rh: 0.25                        # [L] Low-RH dry heat
+
+desiccant_licl:
+  sol_cp_J_kgK: 2950.0              # [L] Approximate Cp at ~28 wt% LiCl (Conde 2004)
+  sol_density_kg_m3: 1170.0         # [L] Approximate density at ~28 wt% LiCl (Conde 2004)
+  hx_effectiveness: 0.78            # [A] Compact polymer plate solution-to-solution heat exchanger
+  h_abs_J_kg: 2550000.0             # [L] Latent heat + differential heat of dilution (~2550 kJ/kg)
+  absorber_approach_T_C: 24.5       # [A] Absorber solution temperature with indoor cooling
+  regenerator_max_T_C: 40.0         # [L] Strict competition limit <= 40 C
+
+economics:
+  electricity_tariff_INR_kWh: 8.0   # [A] Residential Indian urban tariff (INR/kWh)
+  operating_hours_per_year: 1600.0  # [A] 8 h/day * 200 cooling days/year

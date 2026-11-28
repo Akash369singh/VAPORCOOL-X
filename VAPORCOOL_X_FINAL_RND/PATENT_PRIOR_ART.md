@@ -1,0 +1,6 @@
+# Patent & Commercial Prior-Art Analysis
+
+1. **WO1995033161A1 — "Vacuum dewatering of desiccant brines":** Discloses sub-atmospheric dewatering of liquid desiccants. *Audit:* Confirms vacuum regeneration is prior art; suffers high pump work at residential scale.
+2. **US9423140B2 / US9243810B2 / US11117090B2 (Mojave Energy Systems):** Commercial liquid-desiccant DOAS using membrane-contained contactors and heat-pump coupling. *Audit:* Proves membrane-contained LiCl is commercially viable in large DOAS/commercial units, not yet in low-cost 1.5 TR residential split retrofits.
+3. **Condensate-Fed Condenser Pre-Cooling:** Widely disclosed in academic literature (Sawan 2012, Ibrahim 2017, Ahmed 2025) and commercial misting add-ons.
+4. **Originality Position (Honest):** VAPORCOOL-X v2 does **not** claim to invent membrane contactors, LiCl, or condensate pre-cooling. Its specific engineering contribution is a **non-invasive 1.5 TR retrofit architecture** pairing an internally-cooled 3-fluid PTFE absorber, closed-loop 26.7–28.0 wt% LiCl (for $\le 40^\circ\text{C}$ atmospheric regeneration via a condenser-tube thermal saddle), residual-condensate pre-cooling, and a 9-state ESP32-S3 safety/bypass controller.

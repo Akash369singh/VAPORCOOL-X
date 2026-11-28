@@ -1,0 +1,10 @@
+category,component,spec,unit_cost_INR,provenance
+Membrane Modules,Hydrophobic PTFE flat-plate absorber + regenerator cartridges,"~2.2 m2 total, PP frame",2400.0,[A]
+Desiccant,"Aqueous LiCl solution (26 wt%, 2.5 L inventory)",Food/HVAC grade + inhibitor,750.0,[A]
+Fluid Handling,"Brushless DC magnetic-drive micro-pump (12 V, 12 W)",PP/PVDF wetted parts,850.0,[A]
+Heat Recovery,Compact polymer plate solution-to-solution HX + clip-on condenser coil,"0.78 eff, zero refrigerant cut",1300.0,[A]
+Condenser Pre-Cooler,Cellulose evaporative pad + micro-dosing solenoid,Clip-on outdoor frame,550.0,[A]
+Air Handling,"Low-static tangential bypass fan (12 V, 10 W)",Quiet <28 dBA,600.0,[A]
+ECE Smart Control,ESP32-S3 + 2x SHT45 T/RH + conductivity + leak + INA226 power,PCB + SSR + enclosure,1150.0,[A]
+Plumbing & Safety,"Silicone/PTFE tubing, check valves, dual-wall drip pan, float switch",Leak-containment tray,650.0,[A]
+Enclosure,UV-stabilized ABS/PP indoor & outdoor housings,Tool-free cartridge latch,950.0,[A]

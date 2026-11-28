@@ -1,0 +1,25 @@
+climate,system,feasible_le40C,m_water_desiccant_kg_h,residual_condensate_kg_h,compressor_W,aux_W,total_W,COP,saving_pct,notes
+Hot-Humid Coastal (ISHRAE),1. Baseline Split AC,True,0.0,1.616,1278.9,45.0,1323.9,3.55,0.0,Stock Voltas 1.5 TR
+Hot-Humid Coastal (ISHRAE),2. Condensate Pre-Cooler Only (C2),True,0.0,1.616,1236.6,49.0,1285.6,3.66,2.9,dT_cond=-1.5 K
+Hot-Humid Coastal (ISHRAE),3. Fixed 30% LiCl (<=40 C),True,0.75,0.866,1195.8,83.0,1278.8,3.68,3.41,Active at 40 C
+Hot-Humid Coastal (ISHRAE),"4. VacReg-LD (1.6 kPa, 38 C)",True,0.85,0.766,1179.2,365.0,1544.2,3.04,-16.64,VacPump=290 W
+Hot-Humid Coastal (ISHRAE),5. Old VAPORCOOL-X v1 (Uncooled),False,0.01,1.616,1278.9,45.0,1323.9,3.55,0.0,FAILS: T_sol rises to 24.6 C
+Hot-Humid Coastal (ISHRAE),6. VAPORCOOL-X v2 (Corrected),True,0.864,0.753,1177.4,87.0,1264.4,3.72,4.5,"xi_ss=28.0%, +2.5K lift + res C2"
+Typical Humid Summer (ISHRAE),1. Baseline Split AC,True,0.0,1.616,1237.2,45.0,1282.2,3.67,0.0,Stock Voltas 1.5 TR
+Typical Humid Summer (ISHRAE),2. Condensate Pre-Cooler Only (C2),True,0.0,1.616,1196.4,49.0,1245.4,3.77,2.87,dT_cond=-1.5 K
+Typical Humid Summer (ISHRAE),3. Fixed 30% LiCl (<=40 C),False,0.0,1.616,1237.2,45.0,1282.2,3.67,0.0,INFEASIBLE at <=40 C
+Typical Humid Summer (ISHRAE),"4. VacReg-LD (1.6 kPa, 38 C)",True,0.85,0.766,1140.7,365.0,1505.7,3.12,-17.43,VacPump=290 W
+Typical Humid Summer (ISHRAE),5. Old VAPORCOOL-X v1 (Uncooled),False,0.01,1.616,1237.2,45.0,1282.2,3.67,0.0,FAILS: T_sol rises to 24.6 C
+Typical Humid Summer (ISHRAE),6. VAPORCOOL-X v2 (Corrected),True,0.815,0.801,1137.8,87.0,1224.8,3.84,4.47,"xi_ss=27.5%, +2.5K lift + res C2"
+Monsoon Peak (ISHRAE),1. Baseline Split AC,True,0.0,1.616,1125.8,45.0,1170.8,4.01,0.0,Stock Voltas 1.5 TR
+Monsoon Peak (ISHRAE),2. Condensate Pre-Cooler Only (C2),True,0.0,1.616,1089.1,49.0,1138.1,4.13,2.79,dT_cond=-1.5 K
+Monsoon Peak (ISHRAE),3. Fixed 30% LiCl (<=40 C),False,0.0,1.616,1125.8,45.0,1170.8,4.01,0.0,INFEASIBLE at <=40 C
+Monsoon Peak (ISHRAE),"4. VacReg-LD (1.6 kPa, 38 C)",True,0.85,0.766,1038.0,365.0,1403.0,3.35,-19.83,VacPump=290 W
+Monsoon Peak (ISHRAE),5. Old VAPORCOOL-X v1 (Uncooled),False,0.01,1.616,1125.8,45.0,1170.8,4.01,0.0,FAILS: T_sol rises to 24.6 C
+Monsoon Peak (ISHRAE),6. VAPORCOOL-X v2 (Corrected),True,0.739,0.877,1034.0,87.0,1121.0,4.19,4.25,"xi_ss=26.7%, +2.5K lift + res C2"
+Hot-Dry Summer (ISHRAE),1. Baseline Split AC,True,0.0,0.588,1242.4,45.0,1287.4,3.11,0.0,Stock Voltas 1.5 TR
+Hot-Dry Summer (ISHRAE),2. Condensate Pre-Cooler Only (C2),True,0.0,0.588,1227.3,49.0,1276.3,3.13,0.86,dT_cond=-0.6 K
+Hot-Dry Summer (ISHRAE),3. Fixed 30% LiCl (<=40 C),True,0.0,0.588,1242.4,45.0,1287.4,3.11,0.0,Bypassed (Hot-Dry)
+Hot-Dry Summer (ISHRAE),"4. VacReg-LD (1.6 kPa, 38 C)",True,0.3,0.0,1145.5,185.0,1330.5,3.01,-3.35,VacPump=110 W
+Hot-Dry Summer (ISHRAE),5. Old VAPORCOOL-X v1 (Uncooled),False,0.01,0.588,1242.4,45.0,1287.4,3.11,0.0,FAILS: T_sol rises to 24.6 C
+Hot-Dry Summer (ISHRAE),6. VAPORCOOL-X v2 (Corrected),True,0.0,0.588,1227.3,51.0,1278.3,3.13,0.71,Hot-Dry Eco-Bypass + C2

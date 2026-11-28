@@ -1,0 +1,11 @@
+Test,Expected,Observed,Status
+"01. Psychrometric Benchmark (25C, 50% RH)","W=0.00988, Tdp=13.86 C","W=0.00988, Tdp=13.86 C",PASS
+"02. Conde (2004) LiCl (45 wt%, 25C)",0.110 <= aw <= 0.120,aw=0.1152,PASS
+03. Absorber Moisture Conservation,|m_air - m_sol| < 1e-7 kg/s,Exact match,PASS
+04. Closed-Loop Salt Conservation,|salt_in - salt_end| < 1e-7,Exact match,PASS
+05. Steady-State Mass Balance (Monsoon),|m_abs - m_reg| < 1e-6 kg/s,0.739 kg/h == 0.739 kg/h,PASS
+06. <=40C Regen Equilibrium (Monsoon),30% fails; 26.7% succeeds,pv(30%)=3.22 < 3.40 < pv(26.7%),PASS
+07. Absorber Cooling Necessity,Cooled > 3x Uncooled flux,Verified (0.81 vs <0.2 kg/h),PASS
+08. Pure Water Limiting Case (xi=0),aw = 1.0000,aw = 1.0000,PASS
+09. PTFE Young-Laplace LEP (0.22 um),"LEP > 150 kPa, SF > 10",LEP = 198.1 kPa (SF=16.5x),PASS
+10. Full-System First-Law Accounting,"24 runs, no phantom condensate",All 24 runs verified,PASS

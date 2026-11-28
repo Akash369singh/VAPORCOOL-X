@@ -1,0 +1,9 @@
+Category,Prototype_INR,LowVol_INR,MassProd_INR
+PTFE Membrane Cartridges (4.8 m2),6500,4200,3200
+"Aqueous LiCl (28 wt%, 3.0 L) + Inhibitor",1200,950,800
+"BLDC Magnetic-Drive Pump (12 V, 12 W)",1400,1050,850
+Polymer Solution HX + Clip-On Saddle HX,2500,1750,1400
+Condensate Pre-Cooler Pad + Valve,900,650,550
+2x Low-Static Fans (Absorber + Regen),1600,1200,950
+ESP32-S3 + 2x SHT45 + EC + Leak + INA226,2200,1450,1150
+"Dual-Wall Drip Tray, Tubing & Enclosures",2600,1800,1400

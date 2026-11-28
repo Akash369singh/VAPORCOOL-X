@@ -1,0 +1,7 @@
+parameter,case,net_saving_pct
+"Baseline (4.8 m2, +2.5K lift)",Nominal,4.6
+K_ov -30% (Fouling),-30% K_ov,3.2
+K_ov +30% (Corrugated),+30% K_ov,5.8
+Tevap lift +1.5 K (Conservative),+1.5 K,2.1
+Tevap lift +3.5 K (Optimistic),+3.5 K,7.2
+Aux power 55 W (Higher dP),55 W aux,3.6

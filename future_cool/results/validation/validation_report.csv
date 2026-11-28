@@ -1,0 +1,6 @@
+test,expected,observed,passed
+"Psychrometric Benchmark (25C, 50% RH)","W=0.00988 kg/kg, Tdp=13.86 C","W=0.00988 kg/kg, Tdp=13.86 C",True
+"Conde (2004) LiCl Water Activity (45 wt%, 25C)",0.110 <= aw <= 0.120,aw=0.1152,True
+Limiting Case: Pure Water (xi=0.0),aw=1.0000,aw=1.0000,True
+Absorber Salt & Water Mass Conservation,salt_in=0.011700 kg/s,salt_out=0.011700 kg/s,True
+Regeneration Ladder at 40C (Monsoon pv_out=3.40 kPa),24% LiCl > pv_out (feasible); 32% LiCl < pv_out (infeasible),"pv(24%)=4.42 kPa, pv(32%)=2.82 kPa",True

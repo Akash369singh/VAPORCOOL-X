@@ -1,0 +1,5 @@
+system,hours_yr,tariff_INR,avg_power_saved_W,annual_kWh_saved,gross_INR_saved,annual_maint_INR,retail_INR,payback_years
+VAPORCOOL-X v2,1600.0,8.0,44.0,70.3,563.0,600.0,13905.0,inf
+VAPORCOOL-X v2,1600.0,10.0,44.0,70.3,703.0,600.0,13905.0,134.7
+VAPORCOOL-X v2,3000.0,8.0,44.0,131.9,1055.0,600.0,13905.0,30.6
+VAPORCOOL-X v2,3000.0,10.0,44.0,131.9,1319.0,600.0,13905.0,19.4
